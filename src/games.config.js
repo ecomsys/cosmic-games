@@ -120,7 +120,7 @@ export const GAMES = [
   {
     id: 'cosmic-draughts',
     url: 'https://ecomsys.github.io/cosmic-draughts/',
-    title: { en: 'Checkers', ru: 'Checkers' },
+    title: { en: 'Draughts', ru: 'Draughts' },
     description: {
       en: 'Russian draughts with captures, kings and a full move history.',
       ru: 'Русские шашки с взятиями, дамками и полной историей ходов.',
@@ -130,8 +130,8 @@ export const GAMES = [
     mobileSupported: true,
     image: 'public/images/games/cosmic-draughts.webp',
     alt: {
-      en: 'Screenshot of Checkers gameplay: checkers board in the starting position',
-      ru: 'Скриншот игрового процесса Checkers: шашечная доска в начальной позиции',
+      en: 'Screenshot of Draughts gameplay: draughts board in the starting position',
+      ru: 'Скриншот игрового процесса Draughts: шашечная доска в начальной позиции',
     },
   },
   {

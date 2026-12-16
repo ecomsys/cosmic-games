@@ -16,7 +16,7 @@ The library is rendered by JavaScript from a single data file. Each card links t
 | Arkanoid | arcade | Desktop only |
 | Billiards | sports | Desktop only |
 | Chess | strategy | Mobile supported |
-| Checkers | strategy | Mobile supported |
+| Draughts | strategy | Mobile supported |
 | Tetris | puzzle | Mobile supported |
 | Galaxy | arcade | Desktop only |
 | Snake | arcade | Desktop only |
