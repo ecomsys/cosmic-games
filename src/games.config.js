@@ -69,7 +69,7 @@ export const GAMES = [
   {
     id: 'cosmic-arkanoid',
     url: 'https://ecomsys.github.io/cosmic-arkanoid/',
-    title: { en: 'Cosmic Arkanoid', ru: 'Cosmic Arkanoid' },
+    title: { en: 'Arkanoid', ru: 'Arkanoid' },
     description: {
       en: 'Smash the alien brick wall with your paddle and ball across orbital levels.',
       ru: 'Разбивайте стену инопланетных кирпичей платформой и шаром на орбитальных уровнях.',
@@ -79,14 +79,14 @@ export const GAMES = [
     mobileSupported: false,
     image: 'public/images/games/cosmic-arkanoid.webp',
     alt: {
-      en: 'Screenshot of Cosmic Arkanoid gameplay: paddle, ball and a wall of blue bricks',
-      ru: 'Скриншот игрового процесса Cosmic Arkanoid: платформа, шар и стена синих кирпичей',
+      en: 'Screenshot of Arkanoid gameplay: paddle, ball and a wall of blue bricks',
+      ru: 'Скриншот игрового процесса Arkanoid: платформа, шар и стена синих кирпичей',
     },
   },
   {
     id: 'cosmic-billiards',
     url: 'https://ecomsys.github.io/cosmic-billiards/',
-    title: { en: 'Cosmic Billiards', ru: 'Cosmic Billiards' },
+    title: { en: 'Billiards', ru: 'Billiards' },
     description: {
       en: 'Aim, shoot and sink the numbered balls on a zero-gravity table.',
       ru: 'Целитесь, наносите удары и загоняйте пронумерованные шары в невесомости.',
@@ -96,14 +96,14 @@ export const GAMES = [
     mobileSupported: false,
     image: 'public/images/games/cosmic-billiards.webp',
     alt: {
-      en: 'Screenshot of Cosmic Billiards gameplay: pool table with racked balls and aiming line',
-      ru: 'Скриншот игрового процесса Cosmic Billiards: бильярдный стол с выстроенными шарами и линией прицела',
+      en: 'Screenshot of Billiards gameplay: pool table with racked balls and aiming line',
+      ru: 'Скриншот игрового процесса Billiards: бильярдный стол с выстроенными шарами и линией прицела',
     },
   },
   {
     id: 'cosmic-chess',
     url: 'https://ecomsys.github.io/cosmic-chess/',
-    title: { en: 'Cosmic Chess', ru: 'Cosmic Chess' },
+    title: { en: 'Chess', ru: 'Chess' },
     description: {
       en: 'Classic chess against the computer under a neon starfield.',
       ru: 'Классические шахматы против компьютера под неоновым звёздным небом.',
@@ -113,14 +113,14 @@ export const GAMES = [
     mobileSupported: true,
     image: 'public/images/games/cosmic-chess.webp',
     alt: {
-      en: 'Screenshot of Cosmic Chess gameplay: chessboard with glowing pieces at the start of a game',
-      ru: 'Скриншот игрового процесса Cosmic Chess: шахматная доска со светящимися фигурами в начале партии',
+      en: 'Screenshot of Chess gameplay: chessboard with glowing pieces at the start of a game',
+      ru: 'Скриншот игрового процесса Chess: шахматная доска со светящимися фигурами в начале партии',
     },
   },
   {
     id: 'cosmic-draughts',
     url: 'https://ecomsys.github.io/cosmic-draughts/',
-    title: { en: 'Cosmic Draughts', ru: 'Cosmic Draughts' },
+    title: { en: 'Checkers', ru: 'Checkers' },
     description: {
       en: 'Russian draughts with captures, kings and a full move history.',
       ru: 'Русские шашки с взятиями, дамками и полной историей ходов.',
@@ -130,14 +130,14 @@ export const GAMES = [
     mobileSupported: true,
     image: 'public/images/games/cosmic-draughts.webp',
     alt: {
-      en: 'Screenshot of Cosmic Draughts gameplay: checkers board in the starting position',
-      ru: 'Скриншот игрового процесса Cosmic Draughts: шашечная доска в начальной позиции',
+      en: 'Screenshot of Checkers gameplay: checkers board in the starting position',
+      ru: 'Скриншот игрового процесса Checkers: шашечная доска в начальной позиции',
     },
   },
   {
     id: 'cosmic-tetris',
     url: 'https://ecomsys.github.io/cosmic-tetris/',
-    title: { en: 'Cosmic Tetris', ru: 'Cosmic Tetris' },
+    title: { en: 'Tetris', ru: 'Tetris' },
     description: {
       en: 'Stack falling tetrominoes, clear lines and chase the high score.',
       ru: 'Складывайте падающие фигуры, убирайте линии и гонитесь за рекордом.',
@@ -147,14 +147,14 @@ export const GAMES = [
     mobileSupported: true,
     image: 'public/images/games/cosmic-tetris.webp',
     alt: {
-      en: 'Screenshot of Cosmic Tetris gameplay: falling block above a growing stack',
-      ru: 'Скриншот игрового процесса Cosmic Tetris: падающая фигура над растущей стопкой',
+      en: 'Screenshot of Tetris gameplay: falling block above a growing stack',
+      ru: 'Скриншот игрового процесса Tetris: падающая фигура над растущей стопкой',
     },
   },
   {
     id: 'cosmic-galaxy',
     url: 'https://ecomsys.github.io/cosmic-galaxy/',
-    title: { en: 'Cosmic Galaxy', ru: 'Cosmic Galaxy' },
+    title: { en: 'Galaxy', ru: 'Galaxy' },
     description: {
       en: 'Blast waves of alien ships and defend the galaxy, one level at a time.',
       ru: 'Уничтожайте волны инопланетных кораблей и защищайте галактику уровень за уровнем.',
@@ -164,8 +164,8 @@ export const GAMES = [
     mobileSupported: false,
     image: 'public/images/games/cosmic-galaxy.webp',
     alt: {
-      en: 'Screenshot of Cosmic Galaxy gameplay: player ship facing a formation of alien invaders',
-      ru: 'Скриншот игрового процесса Cosmic Galaxy: корабль игрока против строя инопланетных захватчиков',
+      en: 'Screenshot of Galaxy gameplay: player ship facing a formation of alien invaders',
+      ru: 'Скриншот игрового процесса Galaxy: корабль игрока против строя инопланетных захватчиков',
     },
   },
   {

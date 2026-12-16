@@ -13,12 +13,12 @@ The library is rendered by JavaScript from a single data file. Each card links t
 
 | Game | Categories | Mobile |
 | --- | --- | --- |
-| Cosmic Arkanoid | arcade | Desktop only |
-| Cosmic Billiards | sports | Desktop only |
-| Cosmic Chess | strategy | Mobile supported |
-| Cosmic Draughts | strategy | Mobile supported |
-| Cosmic Tetris | puzzle | Mobile supported |
-| Cosmic Galaxy | arcade | Desktop only |
+| Arkanoid | arcade | Desktop only |
+| Billiards | sports | Desktop only |
+| Chess | strategy | Mobile supported |
+| Checkers | strategy | Mobile supported |
+| Tetris | puzzle | Mobile supported |
+| Galaxy | arcade | Desktop only |
 | Snake | arcade | Desktop only |
 
 ## Features
