@@ -1,6 +1,6 @@
 # Cosmic Games
 
-Static landing page and game catalogue for **Cosmic Games** — six free browser games.
+Static landing page and game catalogue for **Cosmic Games** — seven free browser games.
 Live site: <https://ecomsys.github.io/cosmic-games/>
 
 > No build step and no dependencies. Run a local HTTP server at the repository root and open the page. Publish the `main` branch with GitHub Pages.
@@ -19,6 +19,7 @@ The library is rendered by JavaScript from a single data file. Each card links t
 | Cosmic Draughts | strategy | Mobile supported |
 | Cosmic Tetris | puzzle | Mobile supported |
 | Cosmic Galaxy | arcade | Desktop only |
+| Snake | arcade | Desktop only |
 
 ## Features
 

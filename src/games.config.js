@@ -37,6 +37,7 @@ const GAME_LINK_LANG_MODES = {
   'cosmic-draughts': 'path',
   'cosmic-tetris': 'path',
   'cosmic-galaxy': 'path',
+  'cosmic-snake': 'path',
 };
 
 // Single place forming a game URL. For a 'path' game it appends the
@@ -167,6 +168,23 @@ export const GAMES = [
     alt: {
       en: 'Screenshot of Cosmic Galaxy gameplay: player ship facing a formation of alien invaders',
       ru: 'Скриншот игрового процесса Cosmic Galaxy: корабль игрока против строя инопланетных захватчиков',
+    },
+  },
+  {
+    id: 'cosmic-snake',
+    url: 'https://ecomsys.github.io/cosmic-snake/',
+    title: { en: 'Snake', ru: 'Snake' },
+    description: {
+      en: 'Guide a glowing neon snake, collect energy spheres and star cores, and avoid walls and obstacles.',
+      ru: 'Ведите светящуюся неоновую змейку, собирайте энергетические сферы и звёздные ядра, избегайте стен и препятствий.',
+    },
+    badge: { en: 'ARCADE', ru: 'АРКАДА' },
+    categories: ['arcade'],
+    mobileSupported: false,
+    image: 'public/images/games/cosmic-snake.webp',
+    alt: {
+      en: 'Screenshot of Snake gameplay: a glowing snake on a neon grid arena',
+      ru: 'Скриншот игрового процесса Snake: светящаяся змейка на неоновой сетчатой арене',
     },
   },
 ];
