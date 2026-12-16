@@ -10,7 +10,7 @@ export const TRANSLATIONS = {
   en: {
     'meta.title': 'Cosmic Games — Your Universe of Games',
     'meta.description':
-      'Cosmic Games is a collection of six free browser games: Arkanoid, Billiards, Chess, Draughts, Tetris and Galaxy. Pick your adventure and play instantly.',
+      'Cosmic Games is a collection of seven free browser games: Arkanoid, Billiards, Chess, Draughts, Tetris, Galaxy and Snake. Pick your adventure and play instantly.',
     'logo.label': 'Cosmic Games — back to top',
     'nav.home': 'HOME',
     'nav.games': 'GAMES',
@@ -39,14 +39,10 @@ export const TRANSLATIONS = {
     'games.filter.strategy': 'Strategy',
     'games.filter.sports': 'Sports',
     'games.filter.puzzle': 'Puzzle',
-    'games.filter.action': 'Action',
-    'games.filter.adventure': 'Adventure',
     'games.category.arcade': 'Arcade',
     'games.category.strategy': 'Strategy',
     'games.category.sports': 'Sports',
     'games.category.puzzle': 'Puzzle',
-    'games.category.action': 'Action',
-    'games.category.adventure': 'Adventure',
     'games.filters.label': 'Filter games by category',
     'games.desktopOnly.title': 'Desktop Only',
     'games.desktopOnly.message':
@@ -69,7 +65,7 @@ export const TRANSLATIONS = {
   ru: {
     'meta.title': 'Cosmic Games — вселенная ваших игр',
     'meta.description':
-      'Cosmic Games — коллекция из шести бесплатных браузерных игр: арканоид, бильярд, шахматы, шашки, тетрис и галактика. Выберите приключение и играйте сразу.',
+      'Cosmic Games — коллекция из семи бесплатных браузерных игр: арканоид, бильярд, шахматы, шашки, тетрис, галактика и змейка. Выберите приключение и играйте сразу.',
     'logo.label': 'Cosmic Games — наверх',
     'nav.home': 'ГЛАВНАЯ',
     'nav.games': 'ИГРЫ',
@@ -98,14 +94,10 @@ export const TRANSLATIONS = {
     'games.filter.strategy': 'Стратегии',
     'games.filter.sports': 'Спорт',
     'games.filter.puzzle': 'Головоломки',
-    'games.filter.action': 'Экшен',
-    'games.filter.adventure': 'Приключения',
-    'games.category.arcade': 'Аркада',
-    'games.category.strategy': 'Стратегия',
+    'games.category.arcade': 'Аркады',
+    'games.category.strategy': 'Стратегии',
     'games.category.sports': 'Спорт',
-    'games.category.puzzle': 'Головоломка',
-    'games.category.action': 'Экшен',
-    'games.category.adventure': 'Приключение',
+    'games.category.puzzle': 'Головоломки',
     'games.filters.label': 'Фильтр игр по категории',
     'games.desktopOnly.title': 'Только для компьютера',
     'games.desktopOnly.message':

@@ -25,7 +25,7 @@ The library is rendered by JavaScript from a single data file. Each card links t
 
 - **Dynamic catalogue** — cards are built from the `GAMES` array in `src/games.config.js`. Nothing about games is duplicated in HTML.
 - **Search** — filters by game title in EN and RU at the same time, case-insensitive, combined with the active category. Search starts at 2 characters and applies after a 300 ms pause. A clear button appears while the field has text.
-- **Category filter** — All Games, Arcade, Strategy, Sports, Puzzle, Action, Adventure. A category with no games is hidden. It appears again when a game lists it.
+- **Category filter** — All Games, Arcade, Strategy, Sports, Puzzle. A category with no games is hidden. It appears again when a game lists it.
 - **Mobile badge and desktop-only notice** — mobile-supported games show a green phone icon. Tapping a desktop-only game on a narrow (≤768px) or touch device opens a dialog instead of navigating.
 - **Language routing by address** — the page works at `/`, `/en/`, and `/ru/`. The language comes from the address segment first, then the stored choice, then the browser language, then English. The query string never selects a language. Switching language updates the address with `pushState` (no reload), and Back/Forward restore the language. The choice is stored in `localStorage` under the shared Cosmic key `cosmic-universe-lang`.
 - **Generated language copies** — `en/index.html` and `ru/index.html` are real static files for GitHub Pages. A script generates them from the root page (see below). Do not edit them by hand.
