@@ -20,13 +20,13 @@ const LOCALES = {
   en: {
     title: 'Cosmic Games — Your Universe of Games',
     description:
-      'Cosmic Games is a collection of six free browser games: Arkanoid, Billiards, Chess, Draughts, Tetris and Galaxy. Pick your adventure and play instantly.',
+      'Cosmic Games is a collection of eight free browser games: Arkanoid, Billiards, Chess, Draughts, Tetris, Galaxy, Snake and Boulder Dash. Pick your adventure and play instantly.',
     ogLocale: 'en_US',
   },
   ru: {
     title: 'Cosmic Games — вселенная ваших игр',
     description:
-      'Cosmic Games — коллекция из шести бесплатных браузерных игр: арканоид, бильярд, шахматы, шашки, тетрис и галактика. Выберите приключение и играйте сразу.',
+      'Cosmic Games — коллекция из восьми бесплатных браузерных игр: арканоид, бильярд, шахматы, шашки, тетрис, галактика, змейка и Boulder Dash. Выберите приключение и играйте сразу.',
     ogLocale: 'ru_RU',
   },
 };

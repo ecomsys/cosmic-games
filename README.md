@@ -1,6 +1,6 @@
 # Cosmic Games
 
-Static landing page and game catalogue for **Cosmic Games** — seven free browser games.
+Static landing page and game catalogue for **Cosmic Games** — eight free browser games.
 Live site: <https://ecomsys.github.io/cosmic-games/>
 
 > No build step and no dependencies. Run a local HTTP server at the repository root and open the page. Publish the `main` branch with GitHub Pages.
@@ -20,6 +20,7 @@ The library is rendered by JavaScript from a single data file. Each card links t
 | Tetris | puzzle | Mobile supported |
 | Galaxy | arcade | Desktop only |
 | Snake | arcade | Desktop only |
+| Boulder Dash | arcade | Desktop only |
 
 ## Features
 
@@ -183,7 +184,7 @@ Vite/Actions are not needed: no dependencies, no preprocessing, native ES module
 - **Keep EN/RU in sync** in `index.html`, `src/i18n.js`, and (for meta strings) `scripts/build-locales.mjs`. Regenerate locale copies after HTML edits.
 - **Screenshots:** WebP, 800×500, under `public/images/games/`, named after the game `id`.
 - **Donation button:** currently a disabled `<button>` with a "COMING SOON" badge in all three pages. When a real URL exists, replace it with the commented-out anchor pattern in `index.html` (`target="_blank" rel="noopener noreferrer"`, `data-i18n="donate.button"`), then regenerate.
-- **Hero counters:** `data-count` in `index.html` (currently `06` games, `01` universe, `0` downloads) must match the catalogue.
+- **Hero counters:** `data-count` in `index.html` (currently `08` games, `01` universe, `0` downloads) must match the catalogue.
 - **Breakpoints** in `styles.css` are inclusive `max-width`: 1359px, 1024px, 768px, 640px, 380px, plus `max-height: 700px` and `prefers-reduced-motion`. The desktop-only dialog and mobile scroll rules use the same 768px boundary plus coarse pointers.
 - **Sticky-cover fragility:** the hero-cover effect uses `position: sticky`. It breaks if an ancestor (other than `body`) gains `overflow: hidden`, a transform, or a filter. Read the notes in `styles.css` (`.hero-stage`, `.hero`) and `src/main.js` (hero dimming) before changing layout.
 - **Search rules:** minimum 2 non-space characters, 300 ms debounce, matches EN and RU titles. Keep `SEARCH_MIN_LENGTH` / `SEARCH_DEBOUNCE_MS` in `src/main.js` in sync with this README if they change.

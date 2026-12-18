@@ -10,7 +10,7 @@ export const TRANSLATIONS = {
   en: {
     'meta.title': 'Cosmic Games — Your Universe of Games',
     'meta.description':
-      'Cosmic Games is a collection of seven free browser games: Arkanoid, Billiards, Chess, Draughts, Tetris, Galaxy and Snake. Pick your adventure and play instantly.',
+      'Cosmic Games is a collection of eight free browser games: Arkanoid, Billiards, Chess, Draughts, Tetris, Galaxy, Snake and Boulder Dash. Pick your adventure and play instantly.',
     'logo.label': 'Cosmic Games — back to top',
     'nav.home': 'HOME',
     'nav.games': 'GAMES',
@@ -65,7 +65,7 @@ export const TRANSLATIONS = {
   ru: {
     'meta.title': 'Cosmic Games — вселенная ваших игр',
     'meta.description':
-      'Cosmic Games — коллекция из семи бесплатных браузерных игр: арканоид, бильярд, шахматы, шашки, тетрис, галактика и змейка. Выберите приключение и играйте сразу.',
+      'Cosmic Games — коллекция из восьми бесплатных браузерных игр: арканоид, бильярд, шахматы, шашки, тетрис, галактика, змейка и Boulder Dash. Выберите приключение и играйте сразу.',
     'logo.label': 'Cosmic Games — наверх',
     'nav.home': 'ГЛАВНАЯ',
     'nav.games': 'ИГРЫ',
@@ -213,6 +213,16 @@ export function persistLang(lang) {
  * segment-less visits keep that choice.
  */
 export function detectLang() {
+  // Honour a language already determined by the early inline script in
+  // <head>, so the app never overrides it with a later detection pass.
+  if (
+    typeof window !== 'undefined' &&
+    typeof window.__COSMIC_LANG__ === 'string' &&
+    SUPPORTED_LANGS.includes(window.__COSMIC_LANG__)
+  ) {
+    persistLang(window.__COSMIC_LANG__);
+    return window.__COSMIC_LANG__;
+  }
   const fromPath = getPathLang(
     typeof window !== 'undefined' ? window.location.pathname : '',
   );

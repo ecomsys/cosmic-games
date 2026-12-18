@@ -28,12 +28,16 @@
             }
           }
         }
-        if (lang) document.documentElement.lang = lang;
+        if (lang) {
+          document.documentElement.lang = lang;
+          // Preserve the early decision for src/main.js.
+          window.__COSMIC_LANG__ = lang;
+        }
       } catch (e) { /* fall through to the English default */ }
     })();
   </script>
   <title>Cosmic Games — Your Universe of Games</title>
-  <meta id="meta-description" name="description" content="Cosmic Games is a collection of six free browser games: Arkanoid, Billiards, Chess, Draughts, Tetris and Galaxy. Pick your adventure and play instantly.">
+  <meta id="meta-description" name="description" content="Cosmic Games is a collection of eight free browser games: Arkanoid, Billiards, Chess, Draughts, Tetris, Galaxy, Snake and Boulder Dash. Pick your adventure and play instantly.">
   <link rel="canonical" href="https://ecomsys.github.io/cosmic-games/en/">
   <link rel="alternate" hreflang="en" href="https://ecomsys.github.io/cosmic-games/en/">
   <link rel="alternate" hreflang="ru" href="https://ecomsys.github.io/cosmic-games/ru/">
@@ -41,7 +45,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Cosmic Games">
   <meta property="og:title" content="Cosmic Games — Your Universe of Games">
-  <meta property="og:description" content="Cosmic Games is a collection of six free browser games: Arkanoid, Billiards, Chess, Draughts, Tetris and Galaxy. Pick your adventure and play instantly.">
+  <meta property="og:description" content="Cosmic Games is a collection of eight free browser games: Arkanoid, Billiards, Chess, Draughts, Tetris, Galaxy, Snake and Boulder Dash. Pick your adventure and play instantly.">
   <meta property="og:url" content="https://ecomsys.github.io/cosmic-games/en/">
   <meta property="og:locale" content="en_US">
   <link rel="stylesheet" href="../styles.css">
@@ -112,7 +116,7 @@
           </a>
         </div>
         <dl class="hero-stats">
-          <div><dt data-count="7" data-pad="2">07</dt><dd data-i18n="hero.stat1">games to explore</dd></div>
+          <div><dt data-count="8" data-pad="2">08</dt><dd data-i18n="hero.stat1">games to explore</dd></div>
           <div><dt data-count="1" data-pad="2">01</dt><dd data-i18n="hero.stat2">cosmic universe</dd></div>
           <div><dt data-count="0" data-pad="0">0</dt><dd data-i18n="hero.stat3">downloads &mdash; play in browser</dd></div>
         </dl>
@@ -234,6 +238,6 @@
     </div>
   </div>
 
-  <script type="module" src="../src/main.js"></script>
+  <script type="module" src="../src/main.js" blocking="render"></script>
 </body>
 </html>

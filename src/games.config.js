@@ -36,6 +36,7 @@ const GAME_LINK_LANG_MODES = {
   'cosmic-tetris': 'path',
   'cosmic-galaxy': 'path',
   'cosmic-snake': 'path',
+  'cosmic-boulder-dash': 'path',
 };
 
 // Single place forming a game URL. For a 'path' game it appends the
@@ -183,6 +184,23 @@ export const GAMES = [
     alt: {
       en: 'Screenshot of Snake gameplay: a glowing snake on a neon grid arena',
       ru: 'Скриншот игрового процесса Snake: светящаяся змейка на неоновой сетчатой арене',
+    },
+  },
+  {
+    id: 'cosmic-boulder-dash',
+    url: 'https://ecomsys.github.io/cosmic-boulder-dash/',
+    title: { en: 'Boulder Dash', ru: 'Boulder Dash' },
+    description: {
+      en: 'Dig through caves, collect diamonds, and survive falling boulders and enemies.',
+      ru: 'Копайте пещеры, собирайте алмазы и выживайте среди падающих камней и врагов.',
+    },
+    badge: { en: 'Arcade', ru: 'Аркады' },
+    categories: ['arcade'],
+    mobileSupported: false,
+    image: 'public/images/games/cosmic-boulder-dash.webp',
+    alt: {
+      en: 'Screenshot of Boulder Dash gameplay: Rockford in a cave with boulders and diamonds',
+      ru: 'Скриншот игрового процесса Boulder Dash: Рокфорд в пещере с камнями и алмазами',
     },
   },
 ];
